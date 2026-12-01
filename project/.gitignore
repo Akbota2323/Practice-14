@@ -6,10 +6,15 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+node_modules/
+dist/
+build/
+.env
+.env.*
+*.log
+.DS_Store
+.vscode/
+.bolt/
 
 .vscode/*
 !.vscode/extensions.json
